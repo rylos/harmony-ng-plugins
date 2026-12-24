@@ -56,12 +56,12 @@
       "description": "Control Android TV and Google TV devices over local network via Google TV Remote protocol v2 (TLS/PIN Pairing). PowerOn wakes a TV off the network with Wake-on-LAN.",
       "homepage": "https://github.com/Harmony-NG/harmony-ng-plugins/tree/main/android-tv",
       "download_url": "https://github.com/Harmony-NG/harmony-ng-plugins/releases/download/android-tv-v1.4.3/android-tv-plugin.tar.gz",
-      "sha256": "ec3d2a8abe74c5db37600e0406ad5542958a588feaf33f7a3eea35bce80dd633",
+      "sha256": "c7f83056d5450c2d122b7633db3c79e37f8d53e32408833a2a4e47d4050e731b",
       "next": [
         {
           "version": "1.4.3",
           "download_url": "https://github.com/Harmony-NG/harmony-ng-plugins/releases/download/android-tv-v1.4.3/android-tv-plugin-v4-time64.tar.gz",
-          "sha256": "e38c848f267171d9acbc63632356cb8996d224e84cd6a0ac98b98c614c41dc0a",
+          "sha256": "622c44955d884ee702f9b26c72468d4bb5946caa8624b68b3228a54bc7e259e7",
           "platform": "v4-time64"
         },
         {
@@ -388,39 +388,39 @@
     {
       "id": "onkyo-eiscp",
       "name": "Onkyo / Pioneer / Integra AV Receiver (eISCP)",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "min_harmony_version": "4.0.0",
       "author": "Harmony-NG Community",
       "description": "Control Onkyo, Pioneer (2016 and later) and Integra AV receivers over eISCP (TCP port 60128): discrete power, volume, mute, inputs, and live power, volume, mute and input state.",
       "homepage": "https://github.com/Harmony-NG/harmony-ng-plugins/tree/main/onkyo-eiscp",
-      "download_url": "https://github.com/Harmony-NG/harmony-ng-plugins/releases/download/onkyo-eiscp-v1.1.0/onkyo-eiscp-plugin.tar.gz",
-      "sha256": "6f5c5c96b3344571acaa4259eba5e403203e8ff5506c316311734ba967c8d0d8",
+      "download_url": "https://github.com/Harmony-NG/harmony-ng-plugins/releases/download/onkyo-eiscp-v1.2.0/onkyo-eiscp-plugin.tar.gz",
+      "sha256": "9048ff703f8e0380faca62afb58a7f92ac5905f44862128c57c22a086b1a94b3",
       "next": [
         {
-          "version": "1.1.0",
-          "download_url": "https://github.com/Harmony-NG/harmony-ng-plugins/releases/download/onkyo-eiscp-v1.1.0/onkyo-eiscp-plugin-v4-time64.tar.gz",
-          "sha256": "3e1a212aee866b565389d8324b14761f0d2e1a2817829b0e505f67e1f1ff8c1c",
+          "version": "1.2.0",
+          "download_url": "https://github.com/Harmony-NG/harmony-ng-plugins/releases/download/onkyo-eiscp-v1.2.0/onkyo-eiscp-plugin-v4-time64.tar.gz",
+          "sha256": "6db56fb96dee55d97436c7c73e99a7306ec2ae6de3d771c02dc2dcb71d085166",
           "min_harmony_version": "4.0.0",
           "platform": "v4-time64"
         },
         {
-          "version": "1.1.0",
-          "download_url": "https://github.com/Harmony-NG/harmony-ng-plugins/releases/download/onkyo-eiscp-v1.1.0/onkyo-eiscp-plugin-linux-arm64.tar.gz",
-          "sha256": "a1979b41cccd79cc7f8733b02bbf53226d46805862cdefab2a4031969818b33f",
+          "version": "1.2.0",
+          "download_url": "https://github.com/Harmony-NG/harmony-ng-plugins/releases/download/onkyo-eiscp-v1.2.0/onkyo-eiscp-plugin-linux-arm64.tar.gz",
+          "sha256": "d3d094ca22175f5495958bce90a4ba1ec671af0a770fd4c220cbe59c0bbe0266",
           "min_harmony_version": "4.0.0",
           "platform": "linux-arm64"
         },
         {
-          "version": "1.1.0",
-          "download_url": "https://github.com/Harmony-NG/harmony-ng-plugins/releases/download/onkyo-eiscp-v1.1.0/onkyo-eiscp-plugin-linux-armhf.tar.gz",
-          "sha256": "2bb059d9122853e9b2532c823bec4f2b707793a9d7a4378e65f22b952c83a4e5",
+          "version": "1.2.0",
+          "download_url": "https://github.com/Harmony-NG/harmony-ng-plugins/releases/download/onkyo-eiscp-v1.2.0/onkyo-eiscp-plugin-linux-armhf.tar.gz",
+          "sha256": "5c03ccd19afa6914eb0a5253981c9bcc3a5367f69ec85ed1d2d0cc96ad0d592b",
           "min_harmony_version": "4.0.0",
           "platform": "linux-armhf"
         },
         {
-          "version": "1.1.0",
-          "download_url": "https://github.com/Harmony-NG/harmony-ng-plugins/releases/download/onkyo-eiscp-v1.1.0/onkyo-eiscp-plugin-linux-x86_64.tar.gz",
-          "sha256": "18652850920673e31f78a1db8282e4f85898ee15e13834384a2aa84edc6e1516",
+          "version": "1.2.0",
+          "download_url": "https://github.com/Harmony-NG/harmony-ng-plugins/releases/download/onkyo-eiscp-v1.2.0/onkyo-eiscp-plugin-linux-x86_64.tar.gz",
+          "sha256": "6d5999fa8e7ec623a7e843080496760cb9304d846ab851f1a5428d09be391373",
           "min_harmony_version": "4.0.0",
           "platform": "linux-x86_64"
         }
@@ -479,12 +479,12 @@
       "description": "Control a jailbroken PlayStation 5 running ps5upload over AVA1 (TCP 9120): launch PPSA titles or app names, kill/suspend/resume apps, browser, toast notifications, and Standby/Shutdown/Reboot with Noise XX + 6-digit CPace pairing.",
       "homepage": "https://github.com/Harmony-NG/harmony-ng-plugins/tree/main/ps5-ava",
       "download_url": "https://github.com/Harmony-NG/harmony-ng-plugins/releases/download/ps5-ava-v1.0.0/ps5-ava-plugin.tar.gz",
-      "sha256": "762ce83aef2c96a870534b85fa86a531bf7c96ef37981213af806429c7a5af35",
+      "sha256": "374ff6e88c91d9e85a1e11e7932899e0282e294d4106999ecbc033b2707d48fb",
       "next": [
         {
           "version": "1.0.0",
           "download_url": "https://github.com/Harmony-NG/harmony-ng-plugins/releases/download/ps5-ava-v1.0.0/ps5-ava-plugin-v4-time64.tar.gz",
-          "sha256": "9a7d65d1b3629d7e0653b25482a0a2eb281d8ba424f51d74f164e45348ce57b8",
+          "sha256": "808803092fbe0b2eb620ab74466b6f4759cdd23a42b5769dac96f7eba6867375",
           "min_harmony_version": "4.0.0",
           "platform": "v4-time64"
         },
@@ -618,12 +618,12 @@
       "description": "Control Roku streaming boxes and Roku TVs over local Wi-Fi via External Control Protocol (ECP)",
       "homepage": "https://github.com/Harmony-NG/harmony-ng-plugins/tree/main/roku-ecp",
       "download_url": "https://github.com/Harmony-NG/harmony-ng-plugins/releases/download/roku-ecp-v1.2.2/roku-ecp-plugin.tar.gz",
-      "sha256": "fd3f0a53de24fcdb25b7154081d477339441c016c69713d33c3413c7ab95667e",
+      "sha256": "9f868b16868ba3a7ffa286c3b36ccb299f5aa1a2acc6deb9ca0227fc1bc2bce4",
       "next": [
         {
           "version": "1.2.2",
           "download_url": "https://github.com/Harmony-NG/harmony-ng-plugins/releases/download/roku-ecp-v1.2.2/roku-ecp-plugin-v4-time64.tar.gz",
-          "sha256": "e6effd252788463c88fcedb9db50954537ec11f03245c7c37c896b97037d0332",
+          "sha256": "3c13bf69b1d9a419b948167d80070aaa29e1df0f5bd13fc35acaf2b79335730a",
           "platform": "v4-time64"
         },
         {
@@ -658,12 +658,12 @@
       "description": "Control Samsung Smart TVs (Tizen, 2016 and later) over the local network: every remote key with holds, apps, text, power state, and Wake-on-LAN for PowerOn.",
       "homepage": "https://github.com/Harmony-NG/harmony-ng-plugins/tree/main/samsung-tv",
       "download_url": "https://github.com/Harmony-NG/harmony-ng-plugins/releases/download/samsung-tv-v1.2.0/samsung-tv-plugin.tar.gz",
-      "sha256": "8ee1475b473635e9e46ef6628c1dd7d798c236e1ad1f7c76011681011b794e22",
+      "sha256": "d47bbf590fc957050ac2344152703e0349b5627bdc8dfbd49e4cdb57b5f1f507",
       "next": [
         {
           "version": "1.2.0",
           "download_url": "https://github.com/Harmony-NG/harmony-ng-plugins/releases/download/samsung-tv-v1.2.0/samsung-tv-plugin-v4-time64.tar.gz",
-          "sha256": "9aa79a4d0ac2ed94725d80f72c0dafb311ce12e6d1ddb23745aa1d44f8af969e",
+          "sha256": "35dabfe2b9af8e32c11a2bd35d954bc11c9e5b6579bc08cf3feba30392412e17",
           "platform": "v4-time64"
         },
         {
@@ -878,13 +878,13 @@
         {
           "version": "1.2.0",
           "download_url": "https://github.com/Harmony-NG/harmony-ng-plugins/releases/download/switch2-wake-v1.2.0/switch2-wake-plugin.tar.gz",
-          "sha256": "4d9ab87f068f31d7d6ad794e4a16098b11ff6f7b4ef8c56c709f672d9f3a7b3f",
+          "sha256": "f3d80f1bf34bb6f2ab0d02c47863bc01824b0270e52671bea6c1d7e0e03cc96f",
           "min_harmony_version": "4.0.0"
         },
         {
           "version": "1.2.0",
           "download_url": "https://github.com/Harmony-NG/harmony-ng-plugins/releases/download/switch2-wake-v1.2.0/switch2-wake-plugin-v4-time64.tar.gz",
-          "sha256": "b65eaa671a82b3d03339c8c9981283dc229fe49130ec8c98a8d34ca973e1bdac",
+          "sha256": "654a61d07a9c21c280ad683557c674807a24efe293cf022d75887efd255aef92",
           "min_harmony_version": "4.0.0",
           "platform": "v4-time64"
         },
@@ -968,12 +968,12 @@
       "description": "Turn on PCs, NAS, TVs and consoles with Wake-on-LAN. Add a Wake-on-LAN device, or give any device a command with keyCode PLUGIN:wol:<MAC>.",
       "homepage": "https://github.com/Harmony-NG/harmony-ng-plugins/tree/main/wol",
       "download_url": "https://github.com/Harmony-NG/harmony-ng-plugins/releases/download/wol-v1.0.1/wol-plugin.tar.gz",
-      "sha256": "d6f9cff38c531a6749fa7df40d4b55a30fb122d92c15e4a15422f030c4b95e49",
+      "sha256": "289f6fbe8921d414520d24ab72c1176881854db2f36679cd95466170724fd662",
       "next": [
         {
           "version": "1.0.1",
           "download_url": "https://github.com/Harmony-NG/harmony-ng-plugins/releases/download/wol-v1.0.1/wol-plugin-v4-time64.tar.gz",
-          "sha256": "2c40a4f72074ba76dc9becf79ef6f6dd5beba88accc618af693467ad415e9a34",
+          "sha256": "5b11e64f154ad7584eb7203dd4aff7299a42072d3b5b44b506ecbe8f51055dfa",
           "platform": "v4-time64"
         },
         {
